@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Cafemón - Artisanal Coffee</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "on-tertiary-fixed": "#2c1600",
+                "secondary-fixed": "#ffdbce",
+                "inverse-on-surface": "#f2f2d9",
+                "on-secondary-container": "#795c51",
+                "surface-dim": "#dbdcc3",
+                "on-surface-variant": "#504441",
+                "primary-container": "#5d4037",
+                "outline-variant": "#d4c3be",
+                "surface-container-highest": "#e4e4cc",
+                "on-surface": "#1b1d0e",
+                "on-primary-fixed-variant": "#5d4037",
+                "on-error": "#ffffff",
+                "surface-bright": "#fbfbe2",
+                "surface-variant": "#e4e4cc",
+                "inverse-primary": "#e7bdb1",
+                "on-tertiary-container": "#deac7b",
+                "surface": "#fbfbe2",
+                "primary": "#442a22",
+                "surface-container": "#efefd7",
+                "tertiary": "#482904",
+                "surface-container-low": "#f5f5dc",
+                "error-container": "#ffdad6",
+                "secondary": "#75584d",
+                "error": "#ba1a1a",
+                "on-error-container": "#93000a",
+                "on-primary-container": "#d4ada1",
+                "surface-tint": "#77574d",
+                "inverse-surface": "#303221",
+                "on-secondary": "#ffffff",
+                "surface-container-lowest": "#ffffff",
+                "primary-fixed": "#ffdbd0",
+                "secondary-fixed-dim": "#e4beb2",
+                "on-secondary-fixed": "#2b160f",
+                "on-background": "#1b1d0e",
+                "primary-fixed-dim": "#e7bdb1",
+                "surface-container-high": "#eaead1",
+                "outline": "#827470",
+                "on-tertiary": "#ffffff",
+                "tertiary-container": "#633f18",
+                "on-secondary-fixed-variant": "#5b4137",
+                "tertiary-fixed": "#ffdcbd",
+                "secondary-container": "#fed7ca",
+                "on-primary-fixed": "#2c160e",
+                "tertiary-fixed-dim": "#f0bd8b",
+                "on-tertiary-fixed-variant": "#623f18",
+                "background": "#fbfbe2",
+                "on-primary": "#ffffff"
+              },
+              fontFamily: {
+                "headline": ["Plus Jakarta Sans"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+    <style>
+        body {
+          min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fbfbe2]/80 dark:bg-stone-950/80 backdrop-blur-md flex justify-between items-center px-6 py-4 w-full">
+    <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container">
+            <img class="w-full h-full object-cover" data-alt="Close-up portrait of a man with a friendly expression in a warmly lit artisanal cafe setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOc5ajcOdbnA6FJWja1IcobPdt79_uBxglRcP_-sPtjBARTS9_U6J1Yo5ctXV1DOni8rqU0ZhlYkFTyl-Dvh-HmfT-dox5ucOJYraAVezq4bbEBF1pXpULVXKDKITGKQ1P0UxMT5QoCbvYMnOoy8dZleZpBcSlg9L7zxRt5BtmUEmhQ7mFlmYkueY2YBDU5WwEOCHqC8LnqetRR94b5g5Hq37kqPCVD0RSvXdgmnNdOj-g4qFNRZk1dAzliYBX0tPJ8msz2Fi6zR4"/>
+        </div>
+        <span class="text-[#442a22] dark:text-[#d7ccc8] font-bold italic font-headline text-lg">Cafemón</span>
+    </div>
+    <button class="text-[#442a22] dark:text-[#d7ccc8] hover:opacity-80 transition-opacity">
+        <span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+    </button>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+    <!-- Hero Search Section -->
+    <section class="mb-10">
+        <h1 class="font-headline text-display-lg text-primary font-extrabold leading-tight tracking-tight mb-6">
+            Find the best <br/><span class="text-secondary italic">coffee</span> for you
+        </h1>
+        <div class="relative group">
+            <div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+                <span class="material-symbols-outlined text-outline" data-icon="search">search</span>
+            </div>
+            <input class="w-full pl-12 pr-4 py-4 bg-surface-container-highest border-none rounded-xl focus:ring-1 focus:ring-primary focus:bg-surface transition-all duration-300 placeholder:text-outline/70" placeholder="Find your coffee..." type="text"/>
+        </div>
+    </section>
+    <!-- Category Slider -->
+    <section class="mb-10">
+        <div class="flex overflow-x-auto hide-scrollbar gap-4 -mx-6 px-6">
+            <button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label font-semibold whitespace-nowrap shadow-md">
+                Cappuccino
+            </button>
+            <button class="bg-surface-container-low text-secondary px-6 py-2 rounded-lg font-label font-semibold whitespace-nowrap hover:bg-surface-container-high transition-colors">
+                Macheato
+            </button>
+            <button class="bg-surface-container-low text-secondary px-6 py-2 rounded-lg font-label font-semibold whitespace-nowrap hover:bg-surface-container-high transition-colors">
+                Latte
+            </button>
+            <button class="bg-surface-container-low text-secondary px-6 py-2 rounded-lg font-label font-semibold whitespace-nowrap hover:bg-surface-container-high transition-colors">
+                Americano
+            </button>
+            <button class="bg-surface-container-low text-secondary px-6 py-2 rounded-lg font-label font-semibold whitespace-nowrap hover:bg-surface-container-high transition-colors">
+                Espresso
+            </button>
+        </div>
+    </section>
+    <!-- Coffee Grid -->
+    <section class="grid grid-cols-2 gap-6 pb-12">
+        <!-- Card 1 -->
+        <div th:each="product : ${allProducts}" class="group flex flex-col bg-surface-container-lowest p-3 rounded-xl shadow-none">
+            <div class="relative mb-3 aspect-square overflow-hidden rounded-lg">
+                <img th:src="${product.getImage()}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Overhead shot of a creamy cappuccino with latte art heart on a rustic wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClLHo9pJTZpnuf0DFibiKUTZGiM1QZJylQo0kqEBexRUPLlD-8FqJQMgdX6w1FiyeMXYk_VHw8XlFzV7uJy9idEIgoZbcwukjfiP3QL2xJvFYrGaCAhBFWPhWTXlRb_2xRE3NcS5utjHLudMzord0oDw41BNgaupMHudZxLVkmP_NT2mpqkyGQWcwYrXnoymhxH9Y3Auht56BmuJNTtgiedgU0AxqaO8O-UXZXJdK-LKXvS6-O8dfV6KgvFK5KIQhIA2IAL6abPWQ"/>
+                <div class="absolute top-2 right-2 bg-black/40 backdrop-blur-md rounded-full px-2 py-1 flex items-center gap-1">
+                    <span class="material-symbols-outlined text-yellow-400 text-xs" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+                    <span th:text="${product.getRate()}" class="text-[10px] text-white font-bold">4.8</span>
+                </div>
+            </div>
+            <h3 th:text="${product.getName()}" class="font-headline font-semibold text-primary mb-1">Cappuccino</h3>
+            <p th:text="${product.getDesc()}" class="text-xs text-secondary mb-3">With Chocolate</p>
+            <div class="flex justify-between items-center mt-auto">
+                <span  th:text="${product.getPrice()}" class="font-bold text-primary">$ 4.53</span>
+                <button class="bg-primary text-on-primary w-8 h-8 rounded-lg flex items-center justify-center active:scale-90 transition-transform">
+                    <span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                </button>
+            </div>
+        </div>
+
+    </section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-[#fbfbe2]/90 dark:bg-stone-900/90 backdrop-blur-md z-50 rounded-t-[2rem] shadow-[0_-10px_40px_rgba(27,29,14,0.06)]">
+    <!-- Home Active -->
+    <a class="flex flex-col items-center justify-center bg-[#442a22] text-[#fbfbe2] rounded-full p-3 transition-all duration-300 scale-90 duration-200" href="#">
+        <span class="material-symbols-outlined" data-icon="home" data-weight="fill" style="font-variation-settings: 'FILL' 1;">home</span>
+        <span class="font-['Inter'] text-[10px] tracking-wider uppercase mt-1">Home</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-[#75584d] dark:text-[#a1887f] p-3 hover:text-[#442a22] dark:hover:text-white" href="#">
+        <span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+        <span class="font-['Inter'] text-[10px] tracking-wider uppercase mt-1">Orders</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-[#75584d] dark:text-[#a1887f] p-3 hover:text-[#442a22] dark:hover:text-white" href="#">
+        <span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+        <span class="font-['Inter'] text-[10px] tracking-wider uppercase mt-1">Favorites</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-[#75584d] dark:text-[#a1887f] p-3 hover:text-[#442a22] dark:hover:text-white" href="#">
+        <span class="material-symbols-outlined" data-icon="person">person</span>
+        <span class="font-['Inter'] text-[10px] tracking-wider uppercase mt-1">Profile</span>
+    </a>
+</nav>
+</body></html>
